@@ -25,7 +25,7 @@ export default function Home() {
       ],
       tags: ["WinUI3", "C++", "GoLang"],
       year: "2026",
-      status: "Under Development",
+      status: "Production (1.0.0.0)",
       href: "https://neurabench.com",
     },
     {
@@ -37,7 +37,7 @@ export default function Home() {
       ],
       tags: ["Python", "Tkinter"],
       year: "2025",
-      status: "Live",
+      status: "Live, not under maintenance",
       href: "https://nputest.com",
     },
     {
@@ -59,9 +59,9 @@ export default function Home() {
         "Simple YouTube growth assistant application",
         "Built to help newer creators improve content strategy",
       ],
-      tags: ["Android", "Java"],
+      tags: ["Android", "Java", "Firebase"],
       year: "2024",
-      status: "Live",
+      status: "Live, not under maintenance",
       href: "https://play.google.com/store/apps/details?id=com.parapf.viewgrow",
     },
     {
@@ -71,7 +71,7 @@ export default function Home() {
         "Multiplayer chess with real-time gameplay",
         "Online room-based matches powered by live socket sync",
       ],
-      tags: ["WebSockets", "React"],
+      tags: ["WebSockets", "React", "NodeJS"],
       year: "2019",
       status: "Inactive",
       github: "https://github.com/parapf/chess-online",
@@ -86,7 +86,7 @@ export default function Home() {
       ],
       tags: ["HTML"],
       year: "2024",
-      status: "Live",
+      status: "Live, not under maintenance",
       href: "https://parapf.com/",
     },
     {
@@ -96,9 +96,9 @@ export default function Home() {
         "Simple URL shortener built with HTML, JavaScript, and Firebase",
         "Fast link generation with lightweight management flow",
       ],
-      tags: ["Firebase", "JavaScript"],
+      tags: ["Firebase", "ReactJS"],
       year: "2022",
-      status: "Live",
+      status: "Live, not under maintenance",
       href: "https://pssurl.web.app",
     },
     {
@@ -110,7 +110,7 @@ export default function Home() {
       ],
       tags: ["IoT", "GoLang", "NextJS", "ESP (C++)"],
       year: "2026",
-      status: "In Progress",
+      status: "Finished",
       // href: "https://cloudclock.com",
     }
     // {
@@ -128,27 +128,11 @@ export default function Home() {
     {
       id: "01",
       role: "Founder & Developer",
-      company: "Para Platforms",
-      companies: [
-        { label: "Para Platforms", url: "https://parapf.com/" },
-        { label: "ConferIt", url: "https://conferit.com" },
-      ],
-      type: "Independent",
-      period: "2022 - Present",
-      location: "Remote",
-      highlights: [
-        "Building and shipping utility-first products across web and android",
-        "Development of various tools and utilities",
-      ],
-    },
-    {
-      id: "02",
-      role: "Founder & Developer",
       company: "NeuraBench",
       companyUrl: "https://neurabench.com",
       companies: [
-        { label: "NPU Test (Stress Testing)", url: "https://nputest.com/" },
         { label: "NeuraBench", url: "https://neurabench.com" },
+        { label: "NPU Test (Stress Testing)", url: "https://nputest.com/" },
       ],
       type: "Independent",
       period: "2025 - Present",
@@ -156,8 +140,26 @@ export default function Home() {
       highlights: [
         "Designing repeatable NPU benchmarking pipelines and reports",
         "Building a modern WinUI3 interface for profiling workflows",
+        "Researching over neural processes optimizations"
       ],
     },
+    // {
+    //   id: "02",
+    //   role: "Founder & Developer",
+    //   company: "NeuraBench",
+    //   companyUrl: "https://neurabench.com",
+    //   companies: [
+    //     { label: "NeuraBench", url: "https://neurabench.com" },
+    //     { label: "NPU Test (Stress Testing)", url: "https://nputest.com/" },
+    //   ],
+    //   type: "Independent",
+    //   period: "2025 - Present",
+    //   location: "Remote",
+    //   highlights: [
+    //     "Designing repeatable NPU benchmarking pipelines and reports",
+    //     "Building a modern WinUI3 interface for profiling workflows",
+    //   ],
+    // },
     {
       id: "03",
       role: "Android Developer and Full-stack Developer",
@@ -168,7 +170,7 @@ export default function Home() {
       location: "Remote",
       highlights: [
         "Android application development for the platform",
-        "Working on a few things related to backend and infrastructure as well",
+        "Worked on a few things related to backend and infrastructure as well",
       ],
     },
     {
@@ -189,14 +191,14 @@ export default function Home() {
   const stack = {
     languages: ["Java", "C", "C++", "Go", "Python", "JavaScript", "Kotlin", "SQL", "HTML", "CSS", "Dart"],
     frameworks: ["React", "Next.js", "Node.js", "Express", "Android (Flutter and Android Studio)", "WinUI3"],
-    tools: ["MongoDB", "Firebase", "Supabase", "Neon", "MinIO", "Git", "Cloudflare (Tunnels)", "Netlify", "Vercel", "VPS's (Ubuntu)"],
+    tools: ["MongoDB", "Firebase", "Supabase", "Neon", "PostGresSQL", "MinIO", "Git", "Cloudflare (Tunnels)", "Netlify", "Vercel", "Digital Ocean Droplet (Ubuntu)", "AWS S3", "AWS LightSail"],
   };
 
   const now = {
-    updated: "March 2026",
+    updated: "November 2026",
     focus: [
-      "Building NeuraBench into a reliable NPU benchmarking platform",
-      "Exploring product direction for CloudClock and connected cloud/backend",
+      "Improving account management of NeuraBench",
+      "Working on AI Models with FGPA",
     ],
   };
 
