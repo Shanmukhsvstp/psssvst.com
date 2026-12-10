@@ -1,5 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
+import dynamic from "next/dynamic";
+const ResumePdf = dynamic(() => import("./ResumePdf"), { ssr: false });
 
 export default function Home() {
   const lines = [
@@ -264,6 +266,7 @@ export default function Home() {
             <a href="#experience" className="nav-item">Experience</a>
             <a href="#now" className="nav-item">Now</a>
             <a href="#contact" className="nav-item">Contact</a>
+            <a href="#about" className="nav-item">Resume</a>
           </nav>
         </div>
       </header>
@@ -489,7 +492,7 @@ export default function Home() {
             <p>
               Currently open to the projects/jobs that I've proactively applied to, or genuinely interested in.
             </p>
-            <div className="resume-actions" role="group" aria-label="Resume actions">
+            <div id="resume" className="resume-actions" role="group" aria-label="Resume actions">
               <a
                 href="/resume.pdf"
                 className="tlink text-sm inline-block mt-1"
@@ -682,11 +685,7 @@ export default function Home() {
             </div>
 
             <div className="resume-modal-image-wrap">
-              <img
-                src="/resume.png"
-                alt="Preview of Shanmukha's resume"
-                className="resume-modal-image"
-              />
+              <ResumePdf file="/resume.pdf" />
             </div>
 
             <a
